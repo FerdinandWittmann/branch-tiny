@@ -1,0 +1,14 @@
+{
+  "name": "@branch/publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@branch/core": "0.1.0",
+    "@napi-rs/keyring": "^2.1.0",
+    "chokidar": "^4.0.3",
+    "commander": "^13.1.0",
+    "esbuild": "^0.25.0",
+    "open": "^10.1.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "branch-collective",
+  "description": "Branch Tiny, the skill that builds small phone apps for the Branch app.",
+  "owner": {
+    "name": "Ferdinand Wittmann",
+    "url": "https://branch-collective.io"
+  },
+  "plugins": [
+    {
+      "name": "branch-tiny",
+      "source": "./",
+      "description": "Create, update and publish small phone apps that open in the Branch app, with the code and shared data kept in your own Google Drive."
+    }
+  ]
+}

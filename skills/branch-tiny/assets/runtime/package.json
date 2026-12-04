@@ -1,0 +1,24 @@
+{
+  "name": "branch-authoring-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "branch": "node --import tsx packages/publisher/src/cli.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit --project templates/app",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.2",
+    "vitest": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

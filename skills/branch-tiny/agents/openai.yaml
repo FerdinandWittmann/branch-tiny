@@ -1,0 +1,4 @@
+interface:
+  display_name: "Branch Tiny"
+  short_description: "Build Branch Tiny apps and provide their import links"
+  default_prompt: "Use $branch-tiny to create or update my Branch Tiny app. Create a new app on my Google Drive when a Drive connection works, and as a local app otherwise. Give me the complete app import link when ready, and explain how to paste it into Branch to open the app."
